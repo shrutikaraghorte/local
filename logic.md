@@ -93,3 +93,7 @@ public class ReverseStringEasy {
     }
 }
 ```
+logic for no canvert inti tring
+```
+String s= String.valueOf(n);
+```
